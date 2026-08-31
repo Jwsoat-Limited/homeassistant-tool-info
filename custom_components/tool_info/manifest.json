@@ -1,0 +1,11 @@
+{
+  "domain": "tool_info",
+  "name": "Tool Info",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/jwsoat-limited/homeassistant-tool-info",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "version": "0.1.0"
+}

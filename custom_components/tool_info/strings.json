@@ -1,0 +1,22 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tool Info",
+        "description": "Paste a JSON array of tools. Each tool becomes a Home Assistant device; each item in its sensors object becomes a sensor.",
+        "data": {
+          "name": "Integration name",
+          "tools_json": "Tools JSON"
+        }
+      }
+    },
+    "error": {
+      "invalid_json": "Tools JSON is not valid JSON.",
+      "invalid_tools": "Tools JSON must be an array of objects. Each object needs id, name, and sensors.",
+      "invalid_sensors": "Each tool's sensors field must be an object of sensor_name: value pairs."
+    },
+    "abort": {
+      "already_configured": "Tool Info is already configured."
+    }
+  }
+}

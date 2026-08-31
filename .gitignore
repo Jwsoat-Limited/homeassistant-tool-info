@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Home Assistant
+.storage/
+home-assistant.log*
+*.db
+*.db-shm
+*.db-wal
+
+# OS/editors
+.DS_Store
+.vscode/
+.idea/
